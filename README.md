@@ -5,7 +5,7 @@
 📍 Fort Wayne, Indiana, United States · Open to entry-level AI, software, and data roles — remote or relocation
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/sarath-babu-chinige-a1b147262)
-[![Email](https://img.shields.io/badge/Email-schinige01%40indianatech.net-red?logo=gmail&logoColor=white)](mailto:sarathchinni37@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sarathchinni37@gmail.com-red?logo=gmail&logoColor=white)](mailto:sarathchinni37@gmail.com)
 
 ## About me
 
