@@ -103,3 +103,5 @@ Open to remote work and relocation.
 - LinkedIn: [linkedin.com/in/sarath-babu-chinige-a1b147262](https://linkedin.com/in/sarath-babu-chinige-a1b147262)
 - Email: [schinige01@indianatech.net](mailto:schinige01@indianatech.net)
 - GitHub: [github.com/SARATHCHITTI](https://github.com/SARATHCHITTI)
+
+Open to entry-level AI, software, and data roles — reach out on LinkedIn.
