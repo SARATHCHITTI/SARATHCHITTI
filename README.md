@@ -1,137 +1,105 @@
-# SARATH-CHITTI
-::: {align="center"}
-# SARATH BABU CHINIGE
+# Hi, I'm Sarath Babu Chinige 👋
 
-### AI Engineer · Machine Learning · Generative AI
+**AI / ML Graduate | M.S. Information Systems, Indiana Tech | Python, Machine Learning & LLM Applications**
 
-*Building practical AI applications and exploring ways to make workflows
-smarter.*
+📍 Fort Wayne, Indiana, United States · Open to entry-level AI, software, and data roles — remote or relocation
 
-[LinkedIn](https://linkedin.com/in/sarath-babu-chinige-a1b147262) · Fort
-Wayne, Indiana
-:::
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/sarath-babu-chinige-a1b147262)
+[![Email](https://img.shields.io/badge/Email-schinige01%40indianatech.net-red?logo=gmail&logoColor=white)](mailto:schinige01@indianatech.net)
 
-------------------------------------------------------------------------
+## About me
 
-## About Me
+I am an early-career AI and software professional with an M.S. in Information Systems from Indiana Institute of Technology (GPA 3.70/4.00, October 2026) and a B.Tech in Artificial Intelligence and Machine Learning from Pace Institute of Technology and Sciences.
 
-I'm an AI/ML professional with a background in Artificial Intelligence
-and Machine Learning and graduate-level study in Information Systems. My
-project work includes AI-enabled application development,
-machine-learning models, and data-driven recommendations.
+I build AI-enabled applications and machine-learning projects with Python. As team lead of a three-member team, I coordinated CareBuddy, a React-based healthcare application with patient and doctor workflows, appointment booking, medication reminders, health records, and vital tracking — integrating the Google Gemini API for informational symptom guidance, with Firebase Authentication and Cloud Firestore for sign-in and data, plus access-control checks and booking-conflict prevention.
 
-I enjoy learning emerging technologies, solving technical problems, and
-building applications that connect AI capabilities with useful
-workflows.
+My other project work includes a CNN-based American Sign Language recognition model built with TensorFlow/Keras, and a movie recommendation system built with Python, Pandas, and Scikit-learn, with data preprocessing and model evaluation.
 
--   **Focus areas:** Applied AI, machine learning, Generative AI, and
-    application development
--   **Programming & data:** Python, SQL, Pandas, NumPy
--   **AI/ML:** TensorFlow/Keras, Scikit-learn, CNNs, model testing and
-    validation
--   **Generative AI:** Google Gemini API, LLM API integration, prompt
-    design fundamentals
--   **Application & cloud:** React, JavaScript, Firebase Authentication,
-    Cloud Firestore, AWS fundamentals
--   **Engineering practices:** Git, testing, troubleshooting, technical
-    documentation
+Alongside my studies I completed an AI–ML Virtual Internship with AICTE (model validation with Python, NumPy, and Pandas) and AWS Academy Cloud Foundations (EC2, S3, and IAM), and I hold Cisco's Introduction to Cybersecurity. I was runner-up at a national-level hackathon in India.
 
-## Featured Projects
+## Featured projects
 
-### 01 · CareBuddy --- AI-Powered Healthcare Assistant
+### [CareBuddy — AI-Powered Healthcare Assistant](https://github.com/SARATHCHITTI/CARE-BUDDY)
 
-A React-based healthcare assistant capstone project with patient and
-doctor workflows. The application integrates the Google Gemini API for
-informational, non-diagnostic guidance and uses Firebase services for
-authentication and application data.
+A smart healthcare assistant designed to help users access health information through an AI-powered conversational interface.
 
-**My contributions** - Coordinated team development as capstone team
-lead. - Integrated the Google Gemini API for informational,
-non-diagnostic guidance. - Used Firebase Authentication and Cloud
-Firestore for sign-in and data workflows. - Contributed to testing,
-troubleshooting, workflow coordination, and documentation.
+- Team lead for a three-member team building a React-based healthcare application supporting patient and doctor workflows, appointment booking, medication reminders, health records, and vital tracking
+- Integrated the Google Gemini API to provide informational symptom guidance, limited to non-diagnostic information
+- Used Firebase Authentication and Cloud Firestore for authentication and application data
+- Worked on access-control checks, appointment-booking conflict prevention, and retry handling
 
-**Technology:** React · JavaScript · Google Gemini API · Firebase
-Authentication · Cloud Firestore
+**Tech:** React · Google Gemini API · Firebase Authentication · Cloud Firestore
 
-> Project note: The AI component is intended for informational support,
-> not diagnosis or medical treatment.
+### American Sign Language Recognition
 
-**Repository:** Add your actual repository URL here when ready.
+- Developed a CNN-based image recognition model using TensorFlow/Keras to recognise American Sign Language gestures
+- Applied image preprocessing and model training to classify hand gestures
+- Evaluated model predictions and investigated ways to improve recognition performance
 
-------------------------------------------------------------------------
+**Tech:** Convolutional Neural Networks (CNNs) · TensorFlow/Keras · Image Preprocessing · Model Evaluation
 
-### 02 · Movie Recommendation System
+### Movie Recommendation System
 
-A Python-based recommendation project using data processing and
-machine-learning techniques to generate relevant movie suggestions.
+- Developed a Python-based movie recommendation system using Pandas and Scikit-learn
+- Applied data preprocessing and recommendation techniques to generate relevant movie suggestions
+- Used data analysis and model evaluation to assess the recommendation workflow
 
-**Project highlights** - Used Pandas for data preparation and
-processing. - Applied Scikit-learn and recommendation techniques. -
-Reviewed the recommendation workflow using data analysis and model
-evaluation.
+**Tech:** Python · Pandas · Scikit-learn · Data Preprocessing · Model Evaluation
 
-**Technology:** Python · Pandas · Scikit-learn
+## Tech stack
 
-**Repository:** Add your actual repository URL here when ready.
+**Programming & data:** Python · SQL · JavaScript · Pandas · NumPy · Data Preprocessing
 
-------------------------------------------------------------------------
+**AI & machine learning:** Machine Learning · Convolutional Neural Networks (CNNs) · TensorFlow/Keras · Scikit-learn · Model Testing and Validation
 
-### 03 · American Sign Language Hand Gesture Recognition
+**Generative AI & APIs:** Google Gemini API · LLM API Integration · Prompt Design Fundamentals · REST/API Integration
 
-A computer-vision project that uses a convolutional neural network to
-classify American Sign Language hand gestures.
+**Application development:** React · Firebase Authentication · Cloud Firestore
 
-**Project highlights** - Built a CNN-based image-recognition model using
-TensorFlow/Keras. - Applied image preprocessing and model-training
-techniques. - Evaluated model predictions and considered opportunities
-to improve recognition performance.
+**Databases:** MongoDB · Cloud Firestore · CRUD Operations · Schema Design
 
-**Technology:** Python · TensorFlow/Keras · CNN · Image preprocessing
+**Cloud & tools:** AWS Cloud Foundations · EC2 · S3 · IAM · Git
 
-**Repository:** Add your actual repository URL here when ready.
+**Engineering practices:** Troubleshooting · Debugging · Testing · Technical Documentation · Workflow Coordination
 
-------------------------------------------------------------------------
+## Experience & training
 
-## Experience & Technical Training
+**AI–ML Virtual Intern — AICTE** · July – September 2022 · India
+Practised machine-learning model validation with Python, NumPy, and Pandas. Maintained project documentation and supported workflow coordination.
 
-**AI-ML Virtual Internship --- AICTE** - Practiced machine-learning
-model validation using Python, NumPy, and Pandas. - Maintained project
-documentation and supported organized technical workflows.
+**AWS Academy — Cloud Foundations Trainee** · August – November 2023
+Studied AWS services including EC2, S3, and IAM — covering permissions, access control, and cloud troubleshooting. Completed as AWS Academy Graduate — Cloud Foundations.
 
-**MongoDB Internship** - Worked with NoSQL database concepts, CRUD
-operations, schema design, and query optimization.
-
-**AWS Academy --- Cloud Foundations** - Studied AWS fundamentals,
-including EC2, S3, IAM, permissions, and basic cloud troubleshooting.
+**Team Lead — CareBuddy (Capstone Project), Indiana Institute of Technology** · August – October 2026 · Fort Wayne, Indiana
+See Featured projects above.
 
 ## Education
 
-**Indiana Institute of Technology**\
-Master of Science in Information Systems
+**Indiana Institute of Technology** — M.S., Information Systems · GPA 3.70/4.00 · 2025 – 2026 · Fort Wayne, Indiana
 
-**Pace Institute of Technology and Sciences**\
-Bachelor of Technology in Artificial Intelligence and Machine Learning
+**Pace Institute of Technology and Sciences** — B.Tech, Artificial Intelligence and Machine Learning · February 2020 – May 2024 · Ongole, India
 
-## Certifications & Achievement
+## Certifications & achievements
 
--   AWS Academy Graduate --- AWS Academy Cloud Foundations
--   AI-ML Virtual Internship --- AICTE
--   Introduction to Cybersecurity --- Cisco
--   HTML Training --- Spoken Tutorial
--   Runner-up --- National-Level Hackathon, India
+- AWS Academy Graduate — AWS Academy Cloud Foundations
+- AI–ML Virtual Internship — AICTE
+- Introduction to Cybersecurity — Cisco
+- Runner-up — National-Level Hackathon, India
 
-## Currently Building
+## Currently learning
 
-I'm continuing to strengthen my practical skills in AI application
-development, model evaluation, API integration, and cloud fundamentals.
-I'm interested in entry-level AI Engineer, Junior AI/ML Engineer, and
-applied AI opportunities.
+I am working through a structured AI engineer plan — deepening PyTorch and deep learning, and building toward LLM and RAG applications — committing code as I go.
 
-------------------------------------------------------------------------
+## Open to work
 
-::: {align="center"}
-**Let's connect and build useful technology.**
+I am seeking a full-time entry-level role in the United States:
 
-[LinkedIn](https://linkedin.com/in/sarath-babu-chinige-a1b147262)
-:::
+AI Engineer · Machine Learning Engineer · Software Engineer · Python Developer · Data Analyst · Application Support Analyst · IT Support Specialist
+
+Open to remote work and relocation.
+
+## Connect with me
+
+- LinkedIn: [linkedin.com/in/sarath-babu-chinige-a1b147262](https://linkedin.com/in/sarath-babu-chinige-a1b147262)
+- Email: [schinige01@indianatech.net](mailto:schinige01@indianatech.net)
+- GitHub: [github.com/SARATHCHITTI](https://github.com/SARATHCHITTI)
